@@ -1,4 +1,4 @@
-Welcome to the Double-D.M.S Wiki!
+Welcome to the Double-D.M.S wiki!
 
 ## Monday - 13.12.2021
 On Monday, Daniel, David, Manon, Shirel (we) gathered all up on GW319 at the university and followed the lesson. Our teacher Frans held a presentation on focusing on our target audience. Our audience are 10-to-12-year old children for whom we have to create a serious game. So we all focused and gathered information regarding what the children like. We then discussed what we found and wrote the correct and the important information down. As well as we had to come up with a poster and print it on A3 paper.
