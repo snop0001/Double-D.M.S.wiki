@@ -1,5 +1,4 @@
 Welcome to the Double-D.M.S wiki!
-![General UML](Documentation/UML/uml-project-game.png)
 # Monday-20.12.202
 * Lecture with Frans in the morning
 * As a team, created the general UML
