@@ -42,3 +42,15 @@ Welcome to the Double-D.M.S wiki!
 * Updated our UML diagram(Shirel)
 * Updated the Wiki page on GitHub(David and Daniel)
 * Updated the Project/Issues tab on GitHub(Manon)
+
+Extra Work During Christmas Vacation:
+# Monday - 3.1.2022
+The team decided to meet to try and fix some small issues that we have left in the last week and add some additional features. The work was divided between the two couples just like before:
+David and Daniel worked on adding two extra hallways for future division into levels of difficulties and fixed a problem we had with the dialog screen which was not working properly. 
+Manon and Shirel worked on adding a menu option to the game that will show the amount of candies and hints that were collected by the player, created menu class and user-Data.
+Afterwards both couples updated the rest of the group and together updated our codes, fixed problems and checked that everything works.
+
+#Tuesday - 4.1.2022
+Manon and Shirel chose to continue working on their tasks of the day before and update the UML as well as the Wiki according to the recent updates.
+Together they fixed some bugs related to the player creation (was being created in each room instead of just once), changed the connections between the classes (where player is created how it is being passed, connecting user-Data to the player, added class collectibles, fixed bugs with changing room locations).
+Afterwards they updated the documentation of the recent work.
