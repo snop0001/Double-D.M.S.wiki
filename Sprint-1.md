@@ -1,5 +1,5 @@
 Welcome to the Double-D.M.S wiki!
-# Monday-20.12.202
+# Monday-20.12.2021
 * Lecture with Frans in the morning
 * As a team, created the general UML
 * As a team, created a smaller UML which applies only to this sprint.
