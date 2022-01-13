@@ -16,3 +16,4 @@ Shirel and Manon worked on fixing the npcs, the question screens, the dialog scr
 # Thursday-13.01.2022
 Shirel and Manon worked on fixing the hint screen, placed all the hint, question and dialog text according to the room the player is in, and placed instructions on how to use the game throughout the question screens.
 Daniel and David fixed the positions of the npcs, started implementing collision detection, fixed the door and coordinates in the boss room. 
+After implementing everything for that day we had a session with the children to make sure that the game worked and so we could get some feedback on it as well as perhaps new ideas. The UML got updated as well.
