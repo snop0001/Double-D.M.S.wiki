@@ -1,4 +1,3 @@
-# Sprint 2
 Welcome to the Double-D.M.S wiki!
 # Monday-10.01.2022
 The whole team worked on creating this sprint after the stand-up in the morning.
