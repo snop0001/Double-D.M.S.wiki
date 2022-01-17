@@ -1,5 +1,5 @@
 Welcome to the Double-D.M.S wiki!
-# Monday-20.12.2021
+# Monday - 20.12.2021
 * Lecture with Frans in the morning
 * As a team, created the general UML
 * As a team, created a smaller UML which applies only to this sprint.
@@ -7,7 +7,7 @@ Welcome to the Double-D.M.S wiki!
 * As a team, created the starter files needed for our Project.
 * As a team, created the tasks for this sprint
 
-# Tuesday- 21.12.2021
+# Tuesday - 21.12.2021
 * First standup with Elio and Bogomil
 * As a team, we worked together to tailor the "Super-cleaner" app to our needs
 * Divided two groups for pair programming
