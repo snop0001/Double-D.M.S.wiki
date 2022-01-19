@@ -13,5 +13,5 @@ Shirel and Manon implemented all screens as well as the bathrooms and npcs in th
 # Wednesday - 19.01.2022
 We met in the morning to hold our daily stand-up and then went back to our teams to work on the decided work to do.
 Shirel and Manon fixed the dialog of the npcs, added shady guy and his dialog screen, added a lunch lady from whom you can buy hints, updated the project on github.
-Daniel and David worked on fixing the collision, changed some coordinates when leaving specific rooms, they added hitboxes throughout the whole game as well as they added some more music to the game.
+Daniel and David worked on fixing the collision, changed some coordinates when leaving specific rooms, they added hitboxes throughout the whole game as well as they added some more music to the game. They started commenting on some files.
 # Thursday - 20.01.2022
