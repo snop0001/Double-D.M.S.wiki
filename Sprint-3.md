@@ -14,4 +14,7 @@ Shirel and Manon implemented all screens as well as the bathrooms and npcs in th
 We met in the morning to hold our daily stand-up and then went back to our teams to work on the decided work to do.
 Shirel and Manon fixed the dialog of the npcs, added shady guy and his dialog screen, added a lunch lady from whom you can buy hints, updated the project on github.
 Daniel and David worked on fixing the collision, changed some coordinates when leaving specific rooms, they added hitboxes throughout the whole game as well as they added some more music to the game. They started commenting on some files.
+
 # Thursday - 20.01.2022
+In the morning, we held our daily stand-up and discussed what we were going to work on. Shirel and Manon worked on refactoring some classes, changed the question screen to show what is chosen, and changed the images of the npcs.
+David added comments to all the files and fixed an issue with collecting quest items together with Daniel. Daniel changed the names of all the images to make it more clear, he added stars above a few npcs, and he added more sounds to the game. David and Shirel made the UML of Sprint 3. 
